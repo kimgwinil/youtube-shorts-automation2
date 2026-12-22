@@ -27,7 +27,6 @@
     "2aa8ef5c397344aa98e621e64d25b8a5ffda2609",
     "491dab4ddcf2f1578e8f9f4d5c00df6e0f47b6eb",
     "9bcecbb7571f3fa4722475e824b0ac7c94791c2c",
-    "223024c2adfb18dd8ab68bb305218fb144ba2241",
     "4bb1a835a656b76f5b7a27608de144ef55a72fee",
     "580f6211ac6516040340087cb89a620f43a2c8dd",
     "4f29ba4e626f6e440ee2b8faa8634e1e62004b70",
@@ -87,10 +86,10 @@
     "b391cc671201e1479d61e14789db0482acb9c130",
     "0503cc5d67d81ff4910d8882aeb1a42b1711a2c3",
     "cc0b03fbc9a8846babed6a5912be0c9c75db4777",
-    "6d3fb5c2735998e9bbc33d4091a9490c2bce629e"
+    "6d3fb5c2735998e9bbc33d4091a9490c2bce629e",
+    "223024c2adfb18dd8ab68bb305218fb144ba2241"
   ],
   "recent_titles": [
-    "건넨 온기가 돌아오는 자리",
     "폭풍 앞에서, 삶이 시작되는 순간",
     "아는 사람과 움직이는 사람의 차이",
     "흩어진 하루가 방향을 갖는 순간",
@@ -109,10 +108,10 @@
     "빈 종이 위에, 아직 오지 않은 세계가 번진다",
     "자유를 원한다면, 먼저 신발끈부터 묶어라",
     "닫힌 문보다 오래 남는 건, 열지 않은 손잡이",
-    "아이디어가 가치로 바뀌는 차가운 아침"
+    "아이디어가 가치로 바뀌는 차가운 아침",
+    "발길을 멈춘 건, 막힌 길이 아니었다"
   ],
   "recent_quote_ids": [
-    "28d59344521642a898142450d68d80115d340d4f",
     "b5bd2580d1b1efda9d0b385d51c3716cc152b7ec",
     "4ff3071f59f37665227dcbe3926e59b85120eda9",
     "bbf11947363178b06a0ff3608b5f4f282a188087",
@@ -131,10 +130,10 @@
     "b391cc671201e1479d61e14789db0482acb9c130",
     "0503cc5d67d81ff4910d8882aeb1a42b1711a2c3",
     "cc0b03fbc9a8846babed6a5912be0c9c75db4777",
-    "6d3fb5c2735998e9bbc33d4091a9490c2bce629e"
+    "6d3fb5c2735998e9bbc33d4091a9490c2bce629e",
+    "223024c2adfb18dd8ab68bb305218fb144ba2241"
   ],
   "recent_image_fingerprints": [
-    "a10516350aa2b46f",
     "29f9c33823039b24",
     "b460cda08b000fa1",
     "a81d69e8f893fb85",
@@ -153,7 +152,8 @@
     "6b4de313cc8f961a",
     "c24f9d1b21631102",
     "2cfa32fad4a7778c",
-    "49d953d92d03a729"
+    "49d953d92d03a729",
+    "1054d496b34757d8"
   ],
   "recent_visual_styles": [
     "Sumi-e",
@@ -162,7 +162,6 @@
     "ink wash",
     "minimalist",
     "ink_wash",
-    "minimal",
     "realistic",
     "실사",
     "서화",
@@ -170,10 +169,10 @@
     "watercolor",
     "calligraphy",
     "ink",
-    "photoreal"
+    "photoreal",
+    "minimal"
   ],
   "recent_music_signatures": [
-    "88af3dc3e9a4",
     "b807b219c061",
     "08fe6d3baeba",
     "a88ac84332fc",
@@ -192,11 +191,11 @@
     "c477e442d9f6",
     "1d337e5abfbc",
     "b44b25c1ea14",
-    "4ce7dae4bb3a"
+    "4ce7dae4bb3a",
+    "565cc176f4ee"
   ],
   "recent_music_assets": [],
   "recent_dates": [
-    "2026-11-08",
     "2026-11-09",
     "2026-11-10",
     "2026-11-11",
@@ -215,6 +214,7 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ]
 }
