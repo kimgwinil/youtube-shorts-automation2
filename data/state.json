@@ -58,7 +58,6 @@
     "8c5ad036a9407ed5d95bd656da2aeab68e7a4d13",
     "55e3030758a7e78df354fa0a6045fc1826b6db97",
     "5dfae36c58d9bd6eaf1c5d3c53cb3e7a0c09fb18",
-    "0326b61b254df41aca0297f92d2e72a51c51a28c",
     "8cd2384ff0b143980c0151b7b5c6c4bcfd2c3aca",
     "df7ae00048e14dc6edd4f670d6c426df2c000635",
     "6297e1290da7926c4568a898da2116c84083ddf2",
@@ -87,10 +86,10 @@
     "0503cc5d67d81ff4910d8882aeb1a42b1711a2c3",
     "cc0b03fbc9a8846babed6a5912be0c9c75db4777",
     "6d3fb5c2735998e9bbc33d4091a9490c2bce629e",
-    "223024c2adfb18dd8ab68bb305218fb144ba2241"
+    "223024c2adfb18dd8ab68bb305218fb144ba2241",
+    "0326b61b254df41aca0297f92d2e72a51c51a28c"
   ],
   "recent_titles": [
-    "폭풍 앞에서, 삶이 시작되는 순간",
     "아는 사람과 움직이는 사람의 차이",
     "흩어진 하루가 방향을 갖는 순간",
     "지운 일정표에 남겨야 할 단 하나",
@@ -109,10 +108,10 @@
     "자유를 원한다면, 먼저 신발끈부터 묶어라",
     "닫힌 문보다 오래 남는 건, 열지 않은 손잡이",
     "아이디어가 가치로 바뀌는 차가운 아침",
-    "발길을 멈춘 건, 막힌 길이 아니었다"
+    "발길을 멈춘 건, 막힌 길이 아니었다",
+    "겁이 난 자리에서, 미래는 모습을 드러낸다"
   ],
   "recent_quote_ids": [
-    "b5bd2580d1b1efda9d0b385d51c3716cc152b7ec",
     "4ff3071f59f37665227dcbe3926e59b85120eda9",
     "bbf11947363178b06a0ff3608b5f4f282a188087",
     "930cb2ee522fb24021eaae8015e6aba1cd8fde18",
@@ -131,10 +130,10 @@
     "0503cc5d67d81ff4910d8882aeb1a42b1711a2c3",
     "cc0b03fbc9a8846babed6a5912be0c9c75db4777",
     "6d3fb5c2735998e9bbc33d4091a9490c2bce629e",
-    "223024c2adfb18dd8ab68bb305218fb144ba2241"
+    "223024c2adfb18dd8ab68bb305218fb144ba2241",
+    "0326b61b254df41aca0297f92d2e72a51c51a28c"
   ],
   "recent_image_fingerprints": [
-    "29f9c33823039b24",
     "b460cda08b000fa1",
     "a81d69e8f893fb85",
     "e84023a705d5d216",
@@ -153,7 +152,8 @@
     "c24f9d1b21631102",
     "2cfa32fad4a7778c",
     "49d953d92d03a729",
-    "1054d496b34757d8"
+    "1054d496b34757d8",
+    "55b01cf0b0e5a8e7"
   ],
   "recent_visual_styles": [
     "Sumi-e",
@@ -166,14 +166,13 @@
     "실사",
     "서화",
     "illustration",
-    "watercolor",
     "calligraphy",
     "ink",
     "photoreal",
-    "minimal"
+    "minimal",
+    "watercolor"
   ],
   "recent_music_signatures": [
-    "b807b219c061",
     "08fe6d3baeba",
     "a88ac84332fc",
     "c0f954e6796e",
@@ -192,11 +191,11 @@
     "1d337e5abfbc",
     "b44b25c1ea14",
     "4ce7dae4bb3a",
-    "565cc176f4ee"
+    "565cc176f4ee",
+    "20b661b0a31c"
   ],
   "recent_music_assets": [],
   "recent_dates": [
-    "2026-11-09",
     "2026-11-10",
     "2026-11-11",
     "2026-11-12",
@@ -215,6 +214,7 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ]
 }
