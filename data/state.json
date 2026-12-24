@@ -62,7 +62,6 @@
     "df7ae00048e14dc6edd4f670d6c426df2c000635",
     "6297e1290da7926c4568a898da2116c84083ddf2",
     "4a0dcbbd0907c038214445cb201bbfb10e96a743",
-    "f97d0ad8888bd2f01f450a624dcad46f5e493bca",
     "d5dccc677562dab90ebadc98234d56ab9cab7f72",
     "ebba16c7bc661d474493fdea345062ab09228038",
     "d5b654ba2aaecdf56e54f31171425fafc31e7593",
@@ -87,10 +86,10 @@
     "cc0b03fbc9a8846babed6a5912be0c9c75db4777",
     "6d3fb5c2735998e9bbc33d4091a9490c2bce629e",
     "223024c2adfb18dd8ab68bb305218fb144ba2241",
-    "0326b61b254df41aca0297f92d2e72a51c51a28c"
+    "0326b61b254df41aca0297f92d2e72a51c51a28c",
+    "f97d0ad8888bd2f01f450a624dcad46f5e493bca"
   ],
   "recent_titles": [
-    "아는 사람과 움직이는 사람의 차이",
     "흩어진 하루가 방향을 갖는 순간",
     "지운 일정표에 남겨야 할 단 하나",
     "내일을 기다리는 사람은 오늘 무엇을 놓칠까",
@@ -109,10 +108,10 @@
     "닫힌 문보다 오래 남는 건, 열지 않은 손잡이",
     "아이디어가 가치로 바뀌는 차가운 아침",
     "발길을 멈춘 건, 막힌 길이 아니었다",
-    "겁이 난 자리에서, 미래는 모습을 드러낸다"
+    "겁이 난 자리에서, 미래는 모습을 드러낸다",
+    "폭풍이 지나간 뒤에도, 발자국은 남는다"
   ],
   "recent_quote_ids": [
-    "4ff3071f59f37665227dcbe3926e59b85120eda9",
     "bbf11947363178b06a0ff3608b5f4f282a188087",
     "930cb2ee522fb24021eaae8015e6aba1cd8fde18",
     "c339f0f40a7c8b45a049e65df7fc1ef7469eca93",
@@ -131,10 +130,10 @@
     "cc0b03fbc9a8846babed6a5912be0c9c75db4777",
     "6d3fb5c2735998e9bbc33d4091a9490c2bce629e",
     "223024c2adfb18dd8ab68bb305218fb144ba2241",
-    "0326b61b254df41aca0297f92d2e72a51c51a28c"
+    "0326b61b254df41aca0297f92d2e72a51c51a28c",
+    "f97d0ad8888bd2f01f450a624dcad46f5e493bca"
   ],
   "recent_image_fingerprints": [
-    "b460cda08b000fa1",
     "a81d69e8f893fb85",
     "e84023a705d5d216",
     "d5f15ee1498a03e6",
@@ -153,7 +152,8 @@
     "2cfa32fad4a7778c",
     "49d953d92d03a729",
     "1054d496b34757d8",
-    "55b01cf0b0e5a8e7"
+    "55b01cf0b0e5a8e7",
+    "eac1560545a92822"
   ],
   "recent_visual_styles": [
     "Sumi-e",
@@ -173,7 +173,6 @@
     "watercolor"
   ],
   "recent_music_signatures": [
-    "08fe6d3baeba",
     "a88ac84332fc",
     "c0f954e6796e",
     "564da08333b3",
@@ -192,11 +191,11 @@
     "b44b25c1ea14",
     "4ce7dae4bb3a",
     "565cc176f4ee",
-    "20b661b0a31c"
+    "20b661b0a31c",
+    "0c824853ed4d"
   ],
   "recent_music_assets": [],
   "recent_dates": [
-    "2026-11-10",
     "2026-11-11",
     "2026-11-12",
     "2026-11-13",
@@ -215,6 +214,7 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ]
 }
