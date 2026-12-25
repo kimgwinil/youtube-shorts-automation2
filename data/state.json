@@ -87,10 +87,10 @@
     "6d3fb5c2735998e9bbc33d4091a9490c2bce629e",
     "223024c2adfb18dd8ab68bb305218fb144ba2241",
     "0326b61b254df41aca0297f92d2e72a51c51a28c",
-    "f97d0ad8888bd2f01f450a624dcad46f5e493bca"
+    "f97d0ad8888bd2f01f450a624dcad46f5e493bca",
+    "8e2cf2caa2e73f492c569696245b200dee08ef52"
   ],
   "recent_titles": [
-    "흩어진 하루가 방향을 갖는 순간",
     "지운 일정표에 남겨야 할 단 하나",
     "내일을 기다리는 사람은 오늘 무엇을 놓칠까",
     "비가 멈추기 전에, 붓을 다시 드는 법",
@@ -109,10 +109,10 @@
     "아이디어가 가치로 바뀌는 차가운 아침",
     "발길을 멈춘 건, 막힌 길이 아니었다",
     "겁이 난 자리에서, 미래는 모습을 드러낸다",
-    "폭풍이 지나간 뒤에도, 발자국은 남는다"
+    "폭풍이 지나간 뒤에도, 발자국은 남는다",
+    "영하 14도, 골목 끝에서 먼저 켜진 것"
   ],
   "recent_quote_ids": [
-    "bbf11947363178b06a0ff3608b5f4f282a188087",
     "930cb2ee522fb24021eaae8015e6aba1cd8fde18",
     "c339f0f40a7c8b45a049e65df7fc1ef7469eca93",
     "e2399538de6458351a15ebb5787b72518d888a72",
@@ -131,10 +131,10 @@
     "6d3fb5c2735998e9bbc33d4091a9490c2bce629e",
     "223024c2adfb18dd8ab68bb305218fb144ba2241",
     "0326b61b254df41aca0297f92d2e72a51c51a28c",
-    "f97d0ad8888bd2f01f450a624dcad46f5e493bca"
+    "f97d0ad8888bd2f01f450a624dcad46f5e493bca",
+    "8e2cf2caa2e73f492c569696245b200dee08ef52"
   ],
   "recent_image_fingerprints": [
-    "a81d69e8f893fb85",
     "e84023a705d5d216",
     "d5f15ee1498a03e6",
     "7a10356389d1e5df",
@@ -153,7 +153,8 @@
     "49d953d92d03a729",
     "1054d496b34757d8",
     "55b01cf0b0e5a8e7",
-    "eac1560545a92822"
+    "eac1560545a92822",
+    "284209a59dc04044"
   ],
   "recent_visual_styles": [
     "Sumi-e",
@@ -168,12 +169,11 @@
     "illustration",
     "calligraphy",
     "ink",
-    "photoreal",
     "minimal",
-    "watercolor"
+    "watercolor",
+    "photoreal"
   ],
   "recent_music_signatures": [
-    "a88ac84332fc",
     "c0f954e6796e",
     "564da08333b3",
     "fe8e635c3c05",
@@ -192,11 +192,11 @@
     "4ce7dae4bb3a",
     "565cc176f4ee",
     "20b661b0a31c",
-    "0c824853ed4d"
+    "0c824853ed4d",
+    "12b077af0a67"
   ],
   "recent_music_assets": [],
   "recent_dates": [
-    "2026-11-11",
     "2026-11-12",
     "2026-11-13",
     "2026-11-14",
@@ -215,6 +215,7 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ]
 }
